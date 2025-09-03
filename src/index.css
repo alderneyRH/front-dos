@@ -1,0 +1,13 @@
+.seccion-pricipal {
+  display: flex; 
+  background-color: #f0f0f0;
+  height: 100vh;
+}
+
+.contenido-seccion {
+  width: 100%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  background: black; 
+}

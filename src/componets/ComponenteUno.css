@@ -1,0 +1,14 @@
+/* Estilos para el componente uno (lado derecho) */
+.componente-uno {
+  width: 20%; 
+  background-color: #a4e3a4;
+  padding: 20px;
+  text-align: center;
+  border-radius: 5px;
+  height: 100vh;
+}
+
+.componente-uno p {
+  margin: 0;
+  font-weight: bold;
+}

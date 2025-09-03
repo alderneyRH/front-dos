@@ -1,0 +1,25 @@
+.coponente-dos {
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  background-color: #59da6a;
+  padding: 80px;
+  height: 100vh;
+  width: 100%;
+  flex-direction: column;
+}
+
+.componente-tarjeta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80%;
+}
+
+.texto {
+  display: flex;
+  justify-content: flex-end;
+  height: 20%;
+}
+
+
